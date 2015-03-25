@@ -1,0 +1,1 @@
+* [Colors](http://clrs.cc/) - COLORS: A nicer color palette for the web 
