@@ -1,3 +1,13 @@
+# CSS layout
+
+Take a look into calc() method. Very useful.
+
+http://caniuse.com/#feat=calc
+
+Also, take into account measurement units like vw, vh, vmin, vmax... 
+
+http://caniuse.com/#feat=viewport-units
+
 # CSS vertical alignment
 
 ## Method 1
